@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "session-insight-miner"
+version = "0.1.0"
+description = "Walks ~/.claude/projects/ JSONL files and produces per-session cost, cache, and usage reports."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Nick Krzemienski" }]
+keywords = ["claude-code", "anthropic", "jsonl", "cost-analysis", "agentic-development"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.scripts]
+session-insight-miner = "session_insight_miner.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/krzemienski/session-insight-miner"
+Post = "https://withagents.dev/posts/post-21-economics-of-a-session"
+
+[tool.setuptools.packages.find]
+include = ["session_insight_miner*"]
+exclude = ["tests*"]
