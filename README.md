@@ -1,4 +1,12 @@
-# session-insight-miner
+# Session Insight Miner
+
+> Python pipeline mining 696MB of Claude session logs into structured insights.
+
+Live site: [withagents.dev/posts/post-09-session-mining](https://withagents.dev/posts/post-09-session-mining)
+Field journal entry: [withagents.dev/posts/post-09-session-mining](https://withagents.dev/posts/post-09-session-mining)
+
+---
+
 
 A Python CLI that walks `~/.claude/projects/` JSONL session files and produces per-session cost, cache, and usage reports. Also replays sessions as human-readable transcripts and greps the corpus for tool calls, file edits, and shell commands.
 
